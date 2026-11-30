@@ -30,5 +30,6 @@ node_modules/
 # app/libs/sherpa-onnx-2.0.3.aar IS committed (52.4 MB, under GitHub's 100 MB limit).
 # The build verifies it by SHA-256; scripts/fetch_sherpa.sh downloads it again if it is missing.
 
-# Keep specs/docs local (not published to public repository)
-docs/
+# Keep specs/docs local (not published to public repository), except README screenshots
+docs/*
+!docs/screenshots/
