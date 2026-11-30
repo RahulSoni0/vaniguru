@@ -1,0 +1,69 @@
+# VaniGuru: one command builds the app and runs its unit tests.
+#
+#   docker compose up --build            build the image, build the debug APK, run the unit tests,
+#                                        copy the APK to ./out and print the next step
+#   docker compose run --rm vaniguru     the same, and the exit code is the build/test result
+#
+# Optional, each on its own profile (start them by name):
+#   docker compose run --rm rag              build the NCERT pack into your models folder, then run the retrieval eval
+#   docker compose run --rm retrieval-eval   retrieval eval against the pack you already have
+#   docker compose run --rm dataset          export the training dataset (no model is trained)
+#   docker compose run --rm tools-test       Python tests of tools/ncert and tools/viva
+#
+# An Android app cannot run inside Docker. Installing on a phone, pushing the Gemma model and
+# the on-device evals are host steps: ./setup.sh (see SETUP.md).
+#
+# VANIGURU_MODELS: the host folder for the NCERT text, the pack and the dataset
+# (default ~/vaniguru-models, the same folder scripts/vaniguru.sh uses).
+name: vaniguru
+
+x-vaniguru: &vaniguru
+  image: vaniguru-build:0.1.0-demo
+  # Google ships the Linux Android build tools (aapt2) for x86_64 only.
+  platform: linux/amd64
+  build:
+    context: .
+    dockerfile: Dockerfile
+
+services:
+  vaniguru:
+    <<: *vaniguru
+    command: ["build"]
+    volumes:
+      - ./out:/out
+      - gradle-cache:/gradle-cache
+
+  rag:
+    <<: *vaniguru
+    profiles: ["rag"]
+    command: ["rag"]
+    volumes:
+      - ./out:/out
+      - gradle-cache:/gradle-cache
+      - ${VANIGURU_MODELS:-~/vaniguru-models}:/models
+
+  retrieval-eval:
+    <<: *vaniguru
+    profiles: ["eval"]
+    command: ["retrieval-eval"]
+    volumes:
+      - ./out:/out
+      - gradle-cache:/gradle-cache
+      - ${VANIGURU_MODELS:-~/vaniguru-models}:/models:ro
+
+  dataset:
+    <<: *vaniguru
+    profiles: ["dataset"]
+    command: ["dataset"]
+    volumes:
+      - ${VANIGURU_MODELS:-~/vaniguru-models}:/models
+      # Device-eval results from the host (artifacts/eval-*.json), if you have run them.
+      - ./artifacts:/workspace/artifacts:ro
+
+  tools-test:
+    <<: *vaniguru
+    profiles: ["tools-test"]
+    command: ["tools-test"]
+
+volumes:
+  gradle-cache:

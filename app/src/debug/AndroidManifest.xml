@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Debug builds only: lets scripts/smoke_test.sh drive the voice loop over adb. -->
+        <receiver
+            android:name=".debug.DebugCommandReceiver"
+            android:exported="true" />
+    </application>
+
+</manifest>

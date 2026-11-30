@@ -1,0 +1,20 @@
+[
+ {"uid": "fecu104-t001", "answer": {"blanks": [["magnetic materials", "magnetic", "magnetic material", "chumbakiya", "chumbakiya padarth", "चुंबकीय", "megnetic"]]},
+  "support": "The materials which are attracted towards a magnet are called magnetic materials.", "concept": "Magnetic and non-magnetic materials"},
+ {"uid": "fecu104-t004", "answer": {"value": false},
+  "support": "It is not possible to obtain a magnet with a single pole.", "concept": "Poles of magnet"},
+ {"uid": "fecu104-t005", "answer": {"value": true},
+  "support": "The like poles, that is, either the North poles or the South poles of both magnets, repel each other.", "concept": "Attraction and repulsion between magnets"},
+ {"uid": "fecu104-t006", "answer": {"value": false},
+  "support": "We find that maximum iron filings stick near the ends of the bar magnet, as shown in Fig. 4.4, while a very few iron filings stick at the remaining part of the magnet.", "concept": "Poles of magnet"},
+ {"uid": "fecu104-t007", "type": "tf", "stem": "A freely suspended bar magnet always aligns with the north-south direction.",
+  "stem_spoken": "A freely suspended bar magnet always aligns with the north-south direction.", "answer": {"value": true},
+  "support": "A freely suspended magnet comes to rest along the north-south direction.", "concept": "Finding directions"},
+ {"uid": "fecu104-t013", "note": "compass North pole points to geographic north; unlike poles attract, so the Earth's magnetic south pole lies near geographic north",
+  "ref_answer": "Yes. The compass needle's North pole points north, so the Earth's magnet has its South pole near the geographic north and its North pole near the geographic south.",
+  "key_points": [
+   {"t": "the compass needle's North pole points towards north", "w": 0.4, "must": false, "alias": ["points north", "north direction", "uttar", "उत्तर", "north ki taraf"], "wrong": []},
+   {"t": "so the Earth's magnetic South pole is near the geographic north (unlike poles attract)", "w": 0.6, "must": true, "alias": ["south pole near north", "south pole in the north", "south pole north mein", "unlike poles attract", "dakshin dhruv uttar", "दक्षिणी ध्रुव उत्तर"], "wrong": ["north pole near north", "north pole in the north"]}],
+  "support": "A freely suspended magnet rests along the north-south direction because our Earth itself behaves like a giant magnet.",
+  "concept": "Finding directions", "flags": ["derived"]}
+]

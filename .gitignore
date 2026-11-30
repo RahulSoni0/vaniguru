@@ -1,0 +1,34 @@
+# Build outputs and local machine files
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+*.apk
+app/schemas/
+.DS_Store
+
+# Docker and packaging outputs
+out/
+dist/
+
+# Models and data: never in the repository (size, and NCERT content is not ours to redistribute).
+# They live in ~/vaniguru-models (VANIGURU_MODELS).
+*.litertlm
+*.onnx
+*.db
+artifacts/
+
+# Python and Node environments
+tools/.venv/
+.venv/
+__pycache__/
+node_modules/
+
+# app/libs/sherpa-onnx-2.0.3.aar IS committed (52.4 MB, under GitHub's 100 MB limit).
+# The build verifies it by SHA-256; scripts/fetch_sherpa.sh downloads it again if it is missing.
+
+# Keep specs/docs local (not published to public repository)
+docs/

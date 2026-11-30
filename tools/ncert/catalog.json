@@ -1,0 +1,1282 @@
+[
+ {
+  "code": "fekr1",
+  "grade": 6,
+  "subject": "Arts",
+  "title": "Kriti-I",
+  "chapters": 22,
+  "language": "en"
+ },
+ {
+  "code": "fepr1",
+  "grade": 6,
+  "subject": "English",
+  "title": "Poorvi",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "fhml1",
+  "grade": 6,
+  "subject": "Hindi",
+  "title": "Malhar",
+  "chapters": 13,
+  "language": "hi"
+ },
+ {
+  "code": "fegp1",
+  "grade": 6,
+  "subject": "Mathematics",
+  "title": "Ganita Prakash",
+  "chapters": 10,
+  "language": "en"
+ },
+ {
+  "code": "feky1",
+  "grade": 6,
+  "subject": "Physical Education and Well Being",
+  "title": "Khel Yatra",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "fecu1",
+  "grade": 6,
+  "subject": "Science",
+  "title": "Curiosity",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "fees1",
+  "grade": 6,
+  "subject": "Social Science",
+  "title": "Exploring Society India and Beyond",
+  "chapters": 14,
+  "language": "en"
+ },
+ {
+  "code": "fekb1",
+  "grade": 6,
+  "subject": "Vocational Education",
+  "title": "Kaushal Bodh",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "gekr1",
+  "grade": 7,
+  "subject": "Arts",
+  "title": "Kriti",
+  "chapters": 20,
+  "language": "en"
+ },
+ {
+  "code": "gepr1",
+  "grade": 7,
+  "subject": "English",
+  "title": "Poorvi",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ghml1",
+  "grade": 7,
+  "subject": "Hindi",
+  "title": "Malhar",
+  "chapters": 10,
+  "language": "hi"
+ },
+ {
+  "code": "gegp1",
+  "grade": 7,
+  "subject": "Mathematics",
+  "title": "Ganita Prakash",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "gegp2",
+  "grade": 7,
+  "subject": "Mathematics",
+  "title": "Ganita Prakash-II",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "geky1",
+  "grade": 7,
+  "subject": "Physical Education and Well Being",
+  "title": "Khel Yatra",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "gecu1",
+  "grade": 7,
+  "subject": "Science",
+  "title": "Curiosity",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "gees1",
+  "grade": 7,
+  "subject": "Social Science",
+  "title": "Exploring Society India and Beyond Part-I",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "gees2",
+  "grade": 7,
+  "subject": "Social Science",
+  "title": "Exploring Society India and Beyond Part-II",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "gekb1",
+  "grade": 7,
+  "subject": "Vocational Education",
+  "title": "Kaushal Bodh",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "hekr1",
+  "grade": 8,
+  "subject": "Arts",
+  "title": "Kriti",
+  "chapters": 19,
+  "language": "en"
+ },
+ {
+  "code": "hehd1",
+  "grade": 8,
+  "subject": "English",
+  "title": "Honeydew",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "heih1",
+  "grade": 8,
+  "subject": "English",
+  "title": "It So Happend",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "hepr1",
+  "grade": 8,
+  "subject": "English",
+  "title": "Poorvi",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "hhbk1",
+  "grade": 8,
+  "subject": "Hindi",
+  "title": "Bharat Ki Khoj",
+  "chapters": 9,
+  "language": "hi"
+ },
+ {
+  "code": "hhdv1",
+  "grade": 8,
+  "subject": "Hindi",
+  "title": "Durva",
+  "chapters": 19,
+  "language": "hi"
+ },
+ {
+  "code": "hhml1",
+  "grade": 8,
+  "subject": "Hindi",
+  "title": "Malhar",
+  "chapters": 10,
+  "language": "hi"
+ },
+ {
+  "code": "hhsb1",
+  "grade": 8,
+  "subject": "Hindi",
+  "title": "Sanshipt Budhcharit",
+  "chapters": 5,
+  "language": "hi"
+ },
+ {
+  "code": "hhvs1",
+  "grade": 8,
+  "subject": "Hindi",
+  "title": "Vasant",
+  "chapters": 13,
+  "language": "hi"
+ },
+ {
+  "code": "hegp1",
+  "grade": 8,
+  "subject": "Mathematics",
+  "title": "Ganita Prakash Part-I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "hegp2",
+  "grade": 8,
+  "subject": "Mathematics",
+  "title": "Ganita Prakash Part-II",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "hemh1",
+  "grade": 8,
+  "subject": "Mathematics",
+  "title": "Mathematics",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "heky1",
+  "grade": 8,
+  "subject": "Physical Education and Well Being",
+  "title": "Khel Yatra",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "hecu1",
+  "grade": 8,
+  "subject": "Science",
+  "title": "Curiosity",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "hesc1",
+  "grade": 8,
+  "subject": "Science",
+  "title": "Science",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "hees1",
+  "grade": 8,
+  "subject": "Social Science",
+  "title": "Exploring Society India and Beyond Part-I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "hees2",
+  "grade": 8,
+  "subject": "Social Science",
+  "title": "Exploring Society India and Beyond Part-II",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "hess2",
+  "grade": 8,
+  "subject": "Social Science",
+  "title": "Our-Pasts-III",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "hess3",
+  "grade": 8,
+  "subject": "Social Science",
+  "title": "Social And Political Life",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "hess4",
+  "grade": 8,
+  "subject": "Social Science",
+  "title": "Resource And Development(Geography)",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "hekb1",
+  "grade": 8,
+  "subject": "Vocational Education",
+  "title": "Kaushal Bodh",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "iemr1",
+  "grade": 9,
+  "subject": "Arts",
+  "title": "Madhurima",
+  "chapters": 17,
+  "language": "en"
+ },
+ {
+  "code": "iebe1",
+  "grade": 9,
+  "subject": "English",
+  "title": "Kaveri",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "ihga1",
+  "grade": 9,
+  "subject": "Hindi",
+  "title": "Ganga",
+  "chapters": 12,
+  "language": "hi"
+ },
+ {
+  "code": "iemh1",
+  "grade": 9,
+  "subject": "Mathematics",
+  "title": "Ganita Manjari",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "iemh2",
+  "grade": 9,
+  "subject": "Mathematics",
+  "title": "Ganita Manjari PART-II",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "iehp1",
+  "grade": 9,
+  "subject": "Physical Education and Well Being",
+  "title": "Khel Praveen",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "iesc1",
+  "grade": 9,
+  "subject": "Science",
+  "title": "Exploration",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "iekv1",
+  "grade": 9,
+  "subject": "Skill Education",
+  "title": "Kaushal Vikas",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "iest1",
+  "grade": 9,
+  "subject": "Social Science",
+  "title": "Understanding Society India and Beyond PART-I",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "iest2",
+  "grade": 9,
+  "subject": "Social Science",
+  "title": "Understanding Society India and Beyond PART-II",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "ieeo1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "IT Domestic Data Entry Operator",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "iees1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Employability Skill",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "iepg1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Plumber General",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ieva1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Store Operations Assistant",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "ievc1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Cashier",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ieve1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Hand Embroiderer (Addawala)",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ievh1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Hand Embroiderer",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ievs1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Solanceous Crop Cultivator",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "ievt1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Assistant Beauty Therapist",
+  "chapters": 3,
+  "language": "en"
+ },
+ {
+  "code": "ievw1",
+  "grade": 9,
+  "subject": "Vocational",
+  "title": "Animal Health Workers (Agriculture)",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "jeff1",
+  "grade": 10,
+  "subject": "English",
+  "title": "First Flight",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "jefp1",
+  "grade": 10,
+  "subject": "English",
+  "title": "Foot Prints Without feet Supp. Reader",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "jewe2",
+  "grade": 10,
+  "subject": "English",
+  "title": "Words and Expressions 2",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "jehp1",
+  "grade": 10,
+  "subject": "Health and Physical Education",
+  "title": "Health and Physical Education",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "jhkr1",
+  "grade": 10,
+  "subject": "Hindi",
+  "title": "Kritika",
+  "chapters": 3,
+  "language": "hi"
+ },
+ {
+  "code": "jhks1",
+  "grade": 10,
+  "subject": "Hindi",
+  "title": "Kshitij-2",
+  "chapters": 12,
+  "language": "hi"
+ },
+ {
+  "code": "jhsp1",
+  "grade": 10,
+  "subject": "Hindi",
+  "title": "Sparsh",
+  "chapters": 14,
+  "language": "hi"
+ },
+ {
+  "code": "jhsy1",
+  "grade": 10,
+  "subject": "Hindi",
+  "title": "Sanchayan Bhag-2",
+  "chapters": 3,
+  "language": "hi"
+ },
+ {
+  "code": "jemh1",
+  "grade": 10,
+  "subject": "Mathematics",
+  "title": "Mathematics",
+  "chapters": 14,
+  "language": "en"
+ },
+ {
+  "code": "jesc1",
+  "grade": 10,
+  "subject": "Science",
+  "title": "Science",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "jess1",
+  "grade": 10,
+  "subject": "Social Science",
+  "title": "Contemporary India",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "jess2",
+  "grade": 10,
+  "subject": "Social Science",
+  "title": "Understanding Economic Development",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "jess3",
+  "grade": 10,
+  "subject": "Social Science",
+  "title": "India and the Contemporary World-II",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "jess4",
+  "grade": 10,
+  "subject": "Social Science",
+  "title": "Democratic Politics",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "keac1",
+  "grade": 11,
+  "subject": "Accountancy",
+  "title": "Financial Accounting-I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "keac2",
+  "grade": 11,
+  "subject": "Accountancy",
+  "title": "Accountancy-II",
+  "chapters": 2,
+  "language": "en"
+ },
+ {
+  "code": "kebo1",
+  "grade": 11,
+  "subject": "Biology",
+  "title": "Biology",
+  "chapters": 19,
+  "language": "en"
+ },
+ {
+  "code": "kebt1",
+  "grade": 11,
+  "subject": "Biotechnology",
+  "title": "Biotechnology",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "kebs1",
+  "grade": 11,
+  "subject": "Business Studies",
+  "title": "Business Studies",
+  "chapters": 11,
+  "language": "en"
+ },
+ {
+  "code": "kech1",
+  "grade": 11,
+  "subject": "Chemistry",
+  "title": "Chemistry Part-I",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "kech2",
+  "grade": 11,
+  "subject": "Chemistry",
+  "title": "Chemistry Part II",
+  "chapters": 3,
+  "language": "en"
+ },
+ {
+  "code": "kecs1",
+  "grade": 11,
+  "subject": "Computer Science",
+  "title": "Computer Science",
+  "chapters": 11,
+  "language": "en"
+ },
+ {
+  "code": "kect1",
+  "grade": 11,
+  "subject": "Computers and Communication Technology",
+  "title": "CCT Part-I",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kect2",
+  "grade": 11,
+  "subject": "Computers and Communication Technology",
+  "title": "CCT Part-II",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "keec1",
+  "grade": 11,
+  "subject": "Economics",
+  "title": "Indian Economic Development",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kest1",
+  "grade": 11,
+  "subject": "Economics",
+  "title": "Statistics for Economics",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kehb1",
+  "grade": 11,
+  "subject": "English",
+  "title": "Hornbill",
+  "chapters": 14,
+  "language": "en"
+ },
+ {
+  "code": "kesp1",
+  "grade": 11,
+  "subject": "English",
+  "title": "Snapshots Suppl.Reader English",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "keww1",
+  "grade": 11,
+  "subject": "English",
+  "title": "Woven Words",
+  "chapters": 27,
+  "language": "en"
+ },
+ {
+  "code": "kefa1",
+  "grade": 11,
+  "subject": "Fine Art",
+  "title": "An Introduction to Indian Art Part-I",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kegy1",
+  "grade": 11,
+  "subject": "Geography",
+  "title": "India Physical Environment",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "kegy2",
+  "grade": 11,
+  "subject": "Geography",
+  "title": "Fundamental of Physical Geography",
+  "chapters": 14,
+  "language": "en"
+ },
+ {
+  "code": "kegy3",
+  "grade": 11,
+  "subject": "Geography",
+  "title": "Pratical Work in Geography",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "kegd1",
+  "grade": 11,
+  "subject": "Graphics design",
+  "title": "The story of graphic design",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kehp1",
+  "grade": 11,
+  "subject": "Health and Physical Education",
+  "title": "Health and Physical Education",
+  "chapters": 11,
+  "language": "en"
+ },
+ {
+  "code": "kehc1",
+  "grade": 11,
+  "subject": "Heritage Crafts",
+  "title": "Living Craft Traditions of India",
+  "chapters": 10,
+  "language": "en"
+ },
+ {
+  "code": "khan1",
+  "grade": 11,
+  "subject": "Hindi",
+  "title": "Antral",
+  "chapters": 2,
+  "language": "hi"
+ },
+ {
+  "code": "khar1",
+  "grade": 11,
+  "subject": "Hindi",
+  "title": "Aroh",
+  "chapters": 16,
+  "language": "hi"
+ },
+ {
+  "code": "khat1",
+  "grade": 11,
+  "subject": "Hindi",
+  "title": "Antra",
+  "chapters": 16,
+  "language": "hi"
+ },
+ {
+  "code": "khvt1",
+  "grade": 11,
+  "subject": "Hindi",
+  "title": "Vitan",
+  "chapters": 5,
+  "language": "hi"
+ },
+ {
+  "code": "kehs1",
+  "grade": 11,
+  "subject": "History",
+  "title": "Themes in World History",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "kehe1",
+  "grade": 11,
+  "subject": "Home Science",
+  "title": "Human Ecology and Family Sciences Part I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "kehe2",
+  "grade": 11,
+  "subject": "Home Science",
+  "title": "Human Ecology and Family Sciences Part II",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "keip1",
+  "grade": 11,
+  "subject": "Informatics Practices",
+  "title": "Informatics Practices",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "keks1",
+  "grade": 11,
+  "subject": "Knowledge Traditions Practices of India",
+  "title": "Knowledge Traditions Practices of India",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "kemh1",
+  "grade": 11,
+  "subject": "Mathematics",
+  "title": "Mathematics",
+  "chapters": 14,
+  "language": "en"
+ },
+ {
+  "code": "keph1",
+  "grade": 11,
+  "subject": "Physics",
+  "title": "Physics Part-I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "keph2",
+  "grade": 11,
+  "subject": "Physics",
+  "title": "Physics Part-II",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "keps1",
+  "grade": 11,
+  "subject": "Political Science",
+  "title": "Political Theory",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "keps2",
+  "grade": 11,
+  "subject": "Political Science",
+  "title": "India Constitution at Work",
+  "chapters": 10,
+  "language": "en"
+ },
+ {
+  "code": "kepy1",
+  "grade": 11,
+  "subject": "Psychology",
+  "title": "Introduction to Psychology",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "kesy1",
+  "grade": 11,
+  "subject": "Sociology",
+  "title": "Introducing Sociology",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "kesy2",
+  "grade": 11,
+  "subject": "Sociology",
+  "title": "Understanding Society",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "keda1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "General Duty Assistant",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "kedf1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "Dairy Farmer Enterpreneur",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "kefc1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "keoc1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "kepc1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist- Protected Cultivation",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "kevt1",
+  "grade": 11,
+  "subject": "Vocational",
+  "title": "Vision Technician",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "leac1",
+  "grade": 12,
+  "subject": "Accountancy",
+  "title": "Accountancy-I",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "leac2",
+  "grade": 12,
+  "subject": "Accountancy",
+  "title": "Accountancy Part-II",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "leca1",
+  "grade": 12,
+  "subject": "Accountancy",
+  "title": "Computerised Accounting System",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "lebo1",
+  "grade": 12,
+  "subject": "Biology",
+  "title": "Biology",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "lebt1",
+  "grade": 12,
+  "subject": "Biotechnology",
+  "title": "Biotechnology",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "lebs1",
+  "grade": 12,
+  "subject": "Business Studies",
+  "title": "Business Studies-I",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "lebs2",
+  "grade": 12,
+  "subject": "Business Studies",
+  "title": "Business Studies-II",
+  "chapters": 3,
+  "language": "en"
+ },
+ {
+  "code": "lech1",
+  "grade": 12,
+  "subject": "Chemistry",
+  "title": "Chemistry-I",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "lech2",
+  "grade": 12,
+  "subject": "Chemistry",
+  "title": "Chemistry-II",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "lecs1",
+  "grade": 12,
+  "subject": "Computer Science",
+  "title": "Computer Science",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "leec1",
+  "grade": 12,
+  "subject": "Economics",
+  "title": "Introductory Macroeconomics",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "leec2",
+  "grade": 12,
+  "subject": "Economics",
+  "title": "Introductory Microeconomics",
+  "chapters": 5,
+  "language": "en"
+ },
+ {
+  "code": "lefl1",
+  "grade": 12,
+  "subject": "English",
+  "title": "Flamingo",
+  "chapters": 13,
+  "language": "en"
+ },
+ {
+  "code": "lekl1",
+  "grade": 12,
+  "subject": "English",
+  "title": "Kaliedoscope",
+  "chapters": 21,
+  "language": "en"
+ },
+ {
+  "code": "levt1",
+  "grade": 12,
+  "subject": "English",
+  "title": "Vistas",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "lefa1",
+  "grade": 12,
+  "subject": "Fine Art",
+  "title": "An Introduction to Indian Art Part-II",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "legy1",
+  "grade": 12,
+  "subject": "Geography",
+  "title": "Fundamentals of Human Geography",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "legy2",
+  "grade": 12,
+  "subject": "Geography",
+  "title": "India -People And Economy",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "legy3",
+  "grade": 12,
+  "subject": "Geography",
+  "title": "Practical Work in Geography Part II",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "lehc1",
+  "grade": 12,
+  "subject": "Heritage Crafts",
+  "title": "Craft Tradition of India",
+  "chapters": 9,
+  "language": "en"
+ },
+ {
+  "code": "lhan1",
+  "grade": 12,
+  "subject": "Hindi",
+  "title": "Antral Bhag 2",
+  "chapters": 3,
+  "language": "hi"
+ },
+ {
+  "code": "lhar1",
+  "grade": 12,
+  "subject": "Hindi",
+  "title": "Aroh",
+  "chapters": 15,
+  "language": "hi"
+ },
+ {
+  "code": "lhat1",
+  "grade": 12,
+  "subject": "Hindi",
+  "title": "Antra",
+  "chapters": 21,
+  "language": "hi"
+ },
+ {
+  "code": "lhvt1",
+  "grade": 12,
+  "subject": "Hindi",
+  "title": "Vitan",
+  "chapters": 3,
+  "language": "hi"
+ },
+ {
+  "code": "lehs1",
+  "grade": 12,
+  "subject": "History",
+  "title": "Themes in Indian History-I",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "lehs2",
+  "grade": 12,
+  "subject": "History",
+  "title": "Themes in Indian History-II",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "lehs3",
+  "grade": 12,
+  "subject": "History",
+  "title": "Themes in Indian History-III",
+  "chapters": 4,
+  "language": "en"
+ },
+ {
+  "code": "lehe1",
+  "grade": 12,
+  "subject": "Home Science",
+  "title": "Human Ecology and Family Sciences Part I",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lehe2",
+  "grade": 12,
+  "subject": "Home Science",
+  "title": "Human Ecology and Family Sciences Part II",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lehh1",
+  "grade": 12,
+  "subject": "Home Science",
+  "title": "Manav Paristhitik avam Parivar Vigyan Bhag 1",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lehh2",
+  "grade": 12,
+  "subject": "Home Science",
+  "title": "Manav Paristhitiki avam Parivar Vigyan Bhag 2",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "leip1",
+  "grade": 12,
+  "subject": "Informatics Practices",
+  "title": "Informatics Practices",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lemh1",
+  "grade": 12,
+  "subject": "Mathematics",
+  "title": "Mathematics Part-I",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "lemh2",
+  "grade": 12,
+  "subject": "Mathematics",
+  "title": "Mathematics Part-II",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "legd1",
+  "grade": 12,
+  "subject": "New Age Graphics Design",
+  "title": "New Age Graphics Design",
+  "chapters": 12,
+  "language": "en"
+ },
+ {
+  "code": "leph1",
+  "grade": 12,
+  "subject": "Physics",
+  "title": "Physics Part-I",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "leph2",
+  "grade": 12,
+  "subject": "Physics",
+  "title": "Physics Part-II",
+  "chapters": 6,
+  "language": "en"
+ },
+ {
+  "code": "leps1",
+  "grade": 12,
+  "subject": "Political Science",
+  "title": "Contemporary World Politics",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "leps2",
+  "grade": 12,
+  "subject": "Political Science",
+  "title": "Politics in India Since Independence",
+  "chapters": 8,
+  "language": "en"
+ },
+ {
+  "code": "lepy1",
+  "grade": 12,
+  "subject": "Psychology",
+  "title": "Psychology",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lesy1",
+  "grade": 12,
+  "subject": "Sociology",
+  "title": "Indian Society",
+  "chapters": 7,
+  "language": "en"
+ },
+ {
+  "code": "lesy2",
+  "grade": 12,
+  "subject": "Sociology",
+  "title": "Social Change and Development in India",
+  "chapters": 8,
+  "language": "en"
+ }
+]

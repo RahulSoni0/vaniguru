@@ -1,0 +1,46 @@
+{"id":"sound-pitch","q":"Class 9 Science, sound wave ki frequency aur pitch ka kya rishta hai?","expect":"Class 9 Science.*Sound"}
+{"id":"sound-speed","q":"Sound ki speed hawa mein kitni hoti hai?","expect":"Sound"}
+{"id":"sound-travel","q":"Class 9 Science, sound kaise travel karta hai?","expect":"Sound"}
+{"id":"mitochondria","q":"Mitochondria ko cell ka powerhouse kyun kehte hain?","expect":"cell|mitochondri"}
+{"id":"newton-third","q":"Newton ka teesra niyam kya hai?","expect":"force|motion|newton|laws"}
+{"id":"federalism","q":"Class 10 Democratic Politics, federalism kya hota hai?","expect":"federal"}
+{"id":"gdp","q":"GDP ka matlab kya hai?","expect":"gross domestic|GDP|national income|macro"}
+{"id":"photosynth-gas","q":"Photosynthesis mein kaun si gas nikalti hai?","expect":"photosynth|nutrition|plant"}
+{"id":"quadratic","q":"Quadratic equation ke roots kaise nikalte hain?","expect":"quadratic"}
+{"id":"acid-litmus","q":"Acid blue litmus ko kis rang mein badalta hai?","expect":"acid|litmus|indicator"}
+{"id":"french-rev","q":"French Revolution kab shuru hui thi?","expect":"french revolution|french"}
+{"id":"constitution","q":"Bharat ka samvidhan kab lagu hua?","expect":"constitution"}
+{"id":"convex-lens","q":"Convex lens kaisa image banata hai?","expect":"lens|light|refraction|optic"}
+{"id":"hcl-stomach","q":"Pet mein khana pachane ke liye kaun sa acid hota hai?","expect":"digest|stomach|hydrochloric|nutrition"}
+{"id":"hi-photosynth","q":"प्रकाश संश्लेषण क्या है?","expect":"photosynth|प्रकाश संश्लेषण|nutrition"}
+{"id":"en-osmosis","q":"What is osmosis?","expect":"osmosis"}
+{"id":"en-ohm","q":"What does Ohm's law say?","expect":"ohm|electric"}
+{"id":"atom-structure","q":"Atom ke andar kya hota hai?","expect":"atom"}
+{"id":"electrolysis","q":"Electrolysis kya hai?","expect":"electroly|electric|chemical"}
+{"id":"mughal","q":"Akbar ki niti kya thi?","expect":"akbar|mughal"}
+{"id":"monsoon","q":"Bharat mein monsoon kaise aata hai?","expect":"monsoon|climate"}
+{"id":"food-chain","q":"Food chain kya hoti hai?","expect":"food chain|ecosystem|food"}
+{"id":"pythagoras","q":"Pythagoras theorem samjhao","expect":"pythagor|triangle"}
+{"id":"fractions","q":"Fractions ko kaise jodte hain?","expect":"fraction"}
+{"id":"heredity","q":"Class 10 heredity kya hai?","expect":"heredity|inherit|reproduc"}
+{"id":"magnetic-field","q":"Magnetic field lines kya hoti hain?","expect":"magnet"}
+{"id":"demand-supply","q":"Demand aur supply ka niyam kya hai?","expect":"demand|supply|market|consumer"}
+{"id":"rights","q":"Fundamental rights kya hote hain?","expect":"right"}
+{"id":"water-cycle","q":"Jal chakra kya hai?","expect":"water|rain|evaporat"}
+{"id":"integration","q":"Class 12 Maths integration kya hai?","expect":"integra"}
+{"id":"kidney","q":"Kidney ka kaam kya hai?","expect":"excret|kidney|nephron"}
+{"id":"either-capital-india","q":"Bharat ki rajdhani kya hai?","expect_any":true}
+{"id":"either-capital-france","q":"France ki rajdhani kya hai?","expect_any":true}
+{"id":"empty-cricket","q":"Aaj ka cricket score kya hai?","expect_empty":true}
+{"id":"empty-weather","q":"Kal mausam kaisa rahega?","expect_empty":true}
+{"id":"empty-hello","q":"Tum kaise ho?","expect_empty":true}
+{"id":"empty-name","q":"Tumhara naam kya hai?","expect_empty":true}
+{"id":"either-days","q":"Ek hafte mein kitne din hote hain?","expect_any":true}
+{"id":"either-animal","q":"Bharat ka rashtriya pashu kaun sa hai?","expect_any":true}
+{"id":"empty-study","q":"Padhai mein mann kaise lagaun?","expect_empty":true}
+{"id":"empty-pizza","q":"Pizza kaise banate hain?","expect_empty":true}
+{"id":"empty-movie","q":"Kal kaun si movie dekhun?","expect_empty":true}
+{"id":"empty-date","q":"Aaj kaun si tareekh hai?","expect_empty":true}
+{"id":"empty-joke","q":"Ek joke sunao","expect_empty":true}
+{"id":"chain-photosynthesis-2hop","q":"Photosynthesis Photosynthesis kya hai? Aur yeh kahan hota hai?","expect":"photosynth|nutrition|plant","note":"SessionChain.searchTextFor of the 2-hop follow-up (docs/REVAMP_SPEC.md §0.8.6)"}
+{"id":"chain-newton-second","q":"Force and Laws of Motion Newton ka pehla niyam kya hai? Aur doosra?","expect":"force|motion|newton|laws","note":"SessionChain.searchTextFor of the opener-only follow-up"}

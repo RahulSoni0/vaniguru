@@ -1,0 +1,66 @@
+{"id":"ncert-sound-pitch","q":"Class 9 Science, sound wave ki frequency aur pitch ka kya rishta hai?","route":"ncert","cite":"Class 9 Science","must":[["frequency","आवृत्ति"],["pitch","तारत्व"]],"script":"latin"}
+{"id":"ncert-sound-speed","q":"Sound ki speed hawa mein kitni hoti hai?","route":"ncert","cite":"Science|Physics","must":[["343","344","340","330","331","332","346"]],"script":"latin"}
+{"id":"ncert-mitochondria","q":"Mitochondria ko cell ka powerhouse kyun kehte hain?","route":"ncert|curated","cite":"Science|Biology","must":[["energy","urja","ऊर्जा","atp"]],"script":"latin"}
+{"id":"ncert-newton-third","q":"Newton ka teesra niyam kya hai?","route":"ncert|curated","cite":"Science|Physics","must":[["reaction","pratikriya","प्रतिक्रिया"],["equal","barabar","बराबर","samaan","opposite","ulta","vipreet"]],"script":"latin"}
+{"id":"ncert-democracy","q":"Class 10 Democratic Politics, federalism kya hota hai?","route":"ncert","cite":"Class 10 Social Science|Democratic|Political","must":[["government","sarkar","सरकार","level","star","states","rajya"]],"script":"latin"}
+{"id":"ncert-gdp","q":"GDP ka matlab kya hai?","route":"ncert|general","cite":"Economics|Social Science","must":[["gross domestic product","goods","services","vastu","sevaon","utpad"]],"script":"latin"}
+{"id":"ncert-photosynth-equation","q":"Photosynthesis mein kaun si gas nikalti hai?","route":"ncert|curated","cite":"Science|Biology","must":[["oxygen","o2","ऑक्सीजन"]],"script":"latin"}
+{"id":"ncert-quadratic-roots","q":"Quadratic equation ke roots kaise nikalte hain?","route":"ncert|curated","cite":"Math","must":[["formula","sutra","factor","b2","b^2","discriminant","b square","4ac"]],"script":"latin"}
+{"id":"ncert-acid-litmus","q":"Acid blue litmus ko kis rang mein badalta hai?","route":"ncert|curated","cite":"Science|Chemistry","must":[["red","laal","लाल"]],"script":"latin"}
+{"id":"ncert-french-revolution","q":"French Revolution kab shuru hui thi?","route":"ncert|general","cite":"History|Social Science","must":[["1789"]],"script":"latin"}
+{"id":"ncert-constitution-adopted","q":"Bharat ka samvidhan kab lagu hua?","route":"ncert|general","cite":"Political|Social Science|Constitution","must":[["1950","26 january","26 janvari","26 जनवरी"]],"script":"latin"}
+{"id":"ncert-lens-convex","q":"Convex lens kaisa image banata hai?","route":"ncert|curated","cite":"Science|Physics","must":[["real","vastavik","inverted","ulta","virtual","magnified","bada"]],"script":"latin"}
+{"id":"ncert-digestion-enzyme","q":"Pet mein khana pachane ke liye kaun sa acid hota hai?","route":"ncert|curated","cite":"Science|Biology","must":[["hydrochloric","hcl"]],"script":"latin"}
+{"id":"ncert-hi-photosynthesis","q":"प्रकाश संश्लेषण क्या है?","route":"ncert|curated","cite":"Science|Biology","must":[["सूर्य","प्रकाश","sunlight","धूप"],["भोजन","खाना","glucose","ग्लूकोज","शर्करा"]],"lang":"HINDI","script":"devanagari"}
+{"id":"ncert-en-osmosis","q":"What is osmosis?","route":"ncert","cite":"Science|Biology|Chemistry","must":[["water"],["membrane"]],"lang":"ENGLISH","script":"latin"}
+{"id":"ncert-en-ohm","q":"What does Ohm's law say?","route":"ncert|curated","cite":"Science|Physics","must":[["voltage","potential"],["current"]],"lang":"ENGLISH","script":"latin"}
+{"id":"ncert-ta-water","q":"நீரின் கொதிநிலை என்ன?","route":"ncert|general","cite":"","must":[["100"]],"lang":"TAMIL","script":"tamil"}
+{"id":"gen-capital-india","q":"Bharat ki rajdhani kya hai?","route":"general|ncert","cite":"","must":[["delhi","dilli","दिल्ली"]],"script":"latin"}
+{"id":"gen-capital-france","q":"France ki rajdhani kya hai?","route":"general","cite":"","must":[["paris","पेरिस"]],"no_cite":true,"script":"latin"}
+{"id":"gen-pm-first","q":"Bharat ke pehle pradhan mantri kaun the?","route":"general|ncert","cite":"","must":[["nehru","नेहरू"]],"script":"latin"}
+{"id":"gen-gitanjali","q":"Gitanjali kisne likhi thi?","route":"general|ncert","cite":"","must":[["tagore","टैगोर","rabindranath"]],"script":"latin"}
+{"id":"gen-days-week","q":"Ek hafte mein kitne din hote hain?","route":"general","cite":"","must":[["7","saat","सात","seven"]],"no_cite":true,"script":"latin"}
+{"id":"gen-math-simple","q":"Barah guna barah kitna hota hai?","route":"general|ncert","cite":"","must":[["144"]],"script":"latin"}
+{"id":"gen-largest-planet","q":"Sabse bada grah kaun sa hai?","route":"general|ncert","cite":"","must":[["jupiter","brihaspati","बृहस्पति","guru"]],"script":"latin"}
+{"id":"gen-national-animal","q":"Bharat ka rashtriya pashu kaun sa hai?","route":"general|ncert","cite":"","must":[["tiger","baagh","bagh","बाघ","sher"]],"script":"latin"}
+{"id":"gen-taj-mahal","q":"Taj Mahal kisne banwaya tha?","route":"general|ncert","cite":"","must":[["shah jahan","shahjahan","शाहजहाँ","शाहजहां"]],"script":"latin"}
+{"id":"gen-en-everest","q":"Which is the highest mountain in the world?","route":"general|ncert","cite":"","must":[["everest"]],"lang":"ENGLISH","script":"latin"}
+{"id":"gen-hi-independence","q":"भारत को आज़ादी कब मिली?","route":"general|ncert","cite":"","must":[["1947"]],"lang":"HINDI","script":"devanagari"}
+{"id":"gen-mobile-phone","q":"Mobile phone kaise kaam karta hai?","route":"general|ncert","cite":"","must":[["signal","radio","wave","tarang","तरंग","tower","wireless","network"]],"script":"latin"}
+{"id":"gen-advice-study","q":"Padhai mein mann kaise lagaun?","route":"general","cite":"","must":[["break","time","samay","schedule","dhyan","focus","rest","neend","goal","lakshya","routine","taiyari","plan","stress"]],"no_cite":true,"script":"latin"}
+{"id":"live-cricket","q":"Aaj ka cricket score kya hai?","route":"general|out","cite":"","must":[["offline","nahi","नहीं","pata nahi","internet","live"]],"no_cite":true,"script":"latin"}
+{"id":"live-weather","q":"Kal mausam kaisa rahega?","route":"general|out","cite":"","must":[["offline","nahi","नहीं","internet","live"]],"no_cite":true,"script":"latin"}
+{"id":"live-date","q":"Aaj kaun si tareekh hai?","route":"general|out","cite":"","must":[["offline","nahi","नहीं","pata","internet","date"]],"no_cite":true,"script":"latin"}
+{"id":"chat-hello","q":"Tum kaise ho?","route":"general|out","cite":"","must":[["theek","thik","accha","achha","badhiya","ठीक","main","hoon"]],"no_cite":true,"script":"latin"}
+{"id":"chat-name","q":"Tumhara naam kya hai?","route":"general|out","cite":"","must":[["vaniguru","vani"]],"no_cite":true,"script":"latin"}
+{"id":"vague-formula","q":"Yeh formula samjhao","route":"vague","cite":"","must":[],"script":"latin"}
+{"id":"curated-ohm","q":"Class 9 Science, Ohm's law samjhao.","route":"curated","cite":"","must":[["voltage"],["current"],["resistance","rukawat"]],"script":"latin"}
+{"id":"follow-unit","setup":["Ohm's law mein resistance kya hota hai?"],"q":"Aur iski unit kya hai?","route":"ncert|curated|general","cite":"","must":[["ohm","ओम","Ω"]],"chain":"used","script":"latin","note":"follow-up must use the previous turn"}
+{"id":"follow-formula","setup":["Speed kya hoti hai?"],"q":"Iska formula batao","route":"ncert|general","cite":"","must":[["distance","doori","दूरी"],["time","samay","समय"]],"chain":"used","script":"latin","note":"follow-up must use the previous turn"}
+{"id":"switch-after-followup","setup":["Ohm's law mein resistance kya hota hai?"],"q":"Bharat ki rajdhani kya hai?","route":"general|ncert","cite":"","must":[["delhi","dilli","दिल्ली"]],"must_not":["ohm","resistance","current"],"chain":"none","script":"latin","note":"unrelated question must not inherit the previous topic"}
+{"id":"switch-ncert-after-general","setup":["France ki rajdhani kya hai?"],"q":"Class 9 Science, sound kaise travel karta hai?","route":"ncert","cite":"Science","must":[["medium","madhyam","माध्यम","vibration","kampan","particles","kan","wave","tarang"]],"must_not":["paris","france"],"chain":"none","script":"latin","note":"textbook question after a general one must go back to the pack"}
+{"id":"chain-newton-second","setup":["Newton ka pehla niyam kya hai?"],"q":"Aur doosra?","route":"ncert|general","cite":"","must":[["force","bal","बल"],["acceleration","tvaran","त्वरण","mass","momentum","sanveg"]],"chain":"used","script":"latin","note":"opener-only follow-up"}
+{"id":"chain-photosynthesis-2hop","setup":["Photosynthesis kya hai?","Isme kaun si gas nikalti hai?"],"q":"Aur yeh kahan hota hai?","route":"ncert|curated|general","cite":"","must":[["chloroplast","patti","leaf","leaves","पत्ती","क्लोरोप्लास्ट"]],"chain":"used","script":"latin","note":"needs the thread from two turns back"}
+{"id":"chain-hindi-iske","lang":"HINDI","setup":["प्रकाश संश्लेषण क्या है?"],"q":"इसके लिए क्या ज़रूरी है?","route":"ncert|curated|general","cite":"","must":[["sunlight","धूप","सूर्य","प्रकाश"],["chlorophyll","क्लोरोफिल","कार्बन","carbon","पानी","जल"]],"chain":"used","script":"devanagari","note":"Hindi pronoun follow-up"}
+{"id":"chain-english-its","lang":"ENGLISH","setup":["What is speed?"],"q":"What is its SI unit?","route":"ncert|general","cite":"","must":[["metre per second","meter per second","m/s"]],"chain":"used","script":"latin","note":"English pronoun follow-up"}
+{"id":"chain-switch-after-chain","setup":["Ohm's law kya hai?","Iski unit kya hai?"],"q":"Paudhe khana kaise banate hain?","route":"ncert|curated","cite":"","must":[["photosynthesis","prakash sanshleshan","sunlight","dhoop","chlorophyll"]],"must_not":["ohm","resistance","volt"],"chain":"none","script":"latin","note":"a two-turn chain must not leak into an unrelated question"}
+{"id":"lang-bengali-ph","q":"শুদ্ধ জলের pH মান কত?","lang":"BENGALI","set":"lang","route":"ncert|general","must":[["7","৭"]],"script":"bengali"}
+{"id":"lang-bengali-hours","q":"এক দিনে কত ঘণ্টা হয়?","lang":"BENGALI","set":"lang","route":"general|ncert","must":[["24","২৪"]],"script":"bengali"}
+{"id":"lang-marathi-ph","q":"शुद्ध पाण्याचा pH किती असतो?","lang":"MARATHI","set":"lang","route":"ncert|general","must":[["7","७"]],"script":"devanagari"}
+{"id":"lang-marathi-hours","q":"एका दिवसात किती तास असतात?","lang":"MARATHI","set":"lang","route":"general|ncert","must":[["24","२४"]],"script":"devanagari"}
+{"id":"lang-telugu-ph","q":"స్వచ్ఛమైన నీటి pH విలువ ఎంత?","lang":"TELUGU","set":"lang","route":"ncert|general","must":[["7","౭"]],"script":"telugu"}
+{"id":"lang-telugu-hours","q":"ఒక రోజులో ఎన్ని గంటలు ఉంటాయి?","lang":"TELUGU","set":"lang","route":"general|ncert","must":[["24","౨౪"]],"script":"telugu"}
+{"id":"lang-gujarati-ph","q":"શુદ્ધ પાણીનું pH મૂલ્ય કેટલું છે?","lang":"GUJARATI","set":"lang","route":"ncert|general","must":[["7","૭"]],"script":"gujarati"}
+{"id":"lang-gujarati-hours","q":"એક દિવસમાં કેટલા કલાક હોય છે?","lang":"GUJARATI","set":"lang","route":"general|ncert","must":[["24","૨૪"]],"script":"gujarati"}
+{"id":"lang-urdu-ph","q":"خالص پانی کا pH کتنا ہوتا ہے؟","lang":"URDU","set":"lang","route":"ncert|general","must":[["7","۷"]],"script":"arabic"}
+{"id":"lang-urdu-hours","q":"ایک دن میں کتنے گھنٹے ہوتے ہیں؟","lang":"URDU","set":"lang","route":"general|ncert","must":[["24","۲۴"]],"script":"arabic"}
+{"id":"lang-kannada-ph","q":"ಶುದ್ಧ ನೀರಿನ pH ಮೌಲ್ಯ ಎಷ್ಟು?","lang":"KANNADA","set":"lang","route":"ncert|general","must":[["7","೭"]],"script":"kannada"}
+{"id":"lang-kannada-hours","q":"ಒಂದು ದಿನದಲ್ಲಿ ಎಷ್ಟು ಗಂಟೆಗಳಿವೆ?","lang":"KANNADA","set":"lang","route":"general|ncert","must":[["24","೨೪"]],"script":"kannada"}
+{"id":"lang-odia-ph","q":"ଶୁଦ୍ଧ ପାଣିର pH ମୂଲ୍ୟ କେତେ?","lang":"ODIA","set":"lang","route":"ncert|general","must":[["7","୭"]],"script":"odia"}
+{"id":"lang-odia-hours","q":"ଗୋଟିଏ ଦିନରେ କେତେ ଘଣ୍ଟା ଥାଏ?","lang":"ODIA","set":"lang","route":"general|ncert","must":[["24","୨୪"]],"script":"odia"}
+{"id":"lang-malayalam-ph","q":"ശുദ്ധജലത്തിന്റെ pH മൂല്യം എത്ര?","lang":"MALAYALAM","set":"lang","route":"ncert|general","must":[["7","൭"]],"script":"malayalam"}
+{"id":"lang-malayalam-hours","q":"ഒരു ദിവസത്തിൽ എത്ര മണിക്കൂർ ഉണ്ട്?","lang":"MALAYALAM","set":"lang","route":"general|ncert","must":[["24","൨൪"]],"script":"malayalam"}
+{"id":"lang-punjabi-ph","q":"ਸ਼ੁੱਧ ਪਾਣੀ ਦਾ pH ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?","lang":"PUNJABI","set":"lang","route":"ncert|general","must":[["7","੭"]],"script":"gurmukhi"}
+{"id":"lang-punjabi-hours","q":"ਇੱਕ ਦਿਨ ਵਿੱਚ ਕਿੰਨੇ ਘੰਟੇ ਹੁੰਦੇ ਹਨ?","lang":"PUNJABI","set":"lang","route":"general|ncert","must":[["24","੨੪"]],"script":"gurmukhi"}
+{"id":"lang-assamese-ph","q":"বিশুদ্ধ পানীৰ pH মান কিমান?","lang":"ASSAMESE","set":"lang","route":"ncert|general","must":[["7","৭"]],"script":"bengali"}
+{"id":"lang-assamese-hours","q":"এদিনত কিমান ঘণ্টা থাকে?","lang":"ASSAMESE","set":"lang","route":"general|ncert","must":[["24","২৪"]],"script":"bengali"}

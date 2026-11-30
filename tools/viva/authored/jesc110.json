@@ -1,0 +1,60 @@
+[
+ {"uid": "jesc110-t000",
+  "ref_answer": "The ability of the eye lens to adjust its focal length to see both near and distant objects clearly.",
+  "key_points": [
+   {"t": "the eye lens adjusts (changes) its focal length", "w": 0.6, "must": true, "alias": ["focal length", "adjust its focal length", "focal length change", "focal length badal", "फोकस दूरी", "focal lenth"], "wrong": []},
+   {"t": "to see both near and distant objects clearly", "w": 0.4, "must": false, "alias": ["near and far", "near and distant", "paas aur door", "pass aur dur", "पास और दूर", "nearby and distant"], "wrong": []}],
+  "support": "The ability of the eye lens to adjust its focal length is called accommodation.",
+  "concept": "The human eye"},
+ {"uid": "jesc110-t001",
+  "ref_answer": "A concave lens of suitable power.",
+  "key_points": [
+   {"t": "a concave lens", "w": 1.0, "must": true, "alias": ["concave", "concave lens", "avtal", "avtal lens", "अवतल", "diverging lens", "concav"], "wrong": ["convex", "uttal", "उत्तल", "converging"]}],
+  "support": "This defect can be corrected by using a concave lens of suitable power.",
+  "concept": "Defects of vision and their correction"},
+ {"uid": "jesc110-t002",
+  "ref_answer": "For a normal eye the near point is about 25 cm and the far point is at infinity.",
+  "key_points": [
+   {"t": "near point is about 25 cm", "w": 0.5, "must": false, "alias": ["25 cm", "25 centimetre", "pachchees", "pachis", "pachees centimetre", "पच्चीस", "twenty five"], "wrong": []},
+   {"t": "far point is at infinity", "w": 0.5, "must": false, "alias": ["infinity", "anant", "अनंत", "infinite", "infiniti"], "wrong": []}],
+  "support": "For a young adult with normal vision, the near point is about 25 cm. The farthest point upto which the eye can see objects clearly is called the far point of the eye. It is infinity for a normal eye.",
+  "concept": "The human eye"},
+ {"uid": "jesc110-t003",
+  "ref_answer": "Myopia (near-sightedness); it is corrected with a concave lens of suitable power.",
+  "key_points": [
+   {"t": "myopia (near-sightedness)", "w": 0.5, "must": false, "alias": ["myopia", "near-sightedness", "near sightedness", "nearsighted", "nikat drishti", "निकट दृष्टि", "maayopia", "myopiya"], "wrong": ["hypermetropia", "far-sightedness", "door drishti"]},
+   {"t": "corrected by a concave lens", "w": 0.5, "must": false, "alias": ["concave", "concave lens", "avtal", "अवतल", "diverging lens"], "wrong": ["convex", "uttal", "उत्तल"]}],
+  "support": "A person with myopia can see nearby objects clearly but cannot see distant objects distinctly.",
+  "concept": "Defects of vision and their correction"},
+ {"uid": "jesc110-t004", "answer": {"index": 1},
+  "support": "The ability of the eye lens to adjust its focal length is called accommodation.",
+  "concept": "The human eye"},
+ {"uid": "jesc110-t011",
+  "ref_answer": "The focal length of the eye lens cannot be decreased below a certain minimum limit, so objects closer than the near point (25 cm) look blurred.",
+  "key_points": [
+   {"t": "the focal length of the eye lens cannot be decreased below a minimum limit", "w": 0.6, "must": false, "alias": ["focal length", "minimum limit", "cannot decrease", "kam nahi", "limit", "accommodation"], "wrong": []},
+   {"t": "25 cm is the near point (least distance of distinct vision)", "w": 0.4, "must": false, "alias": ["near point", "least distance", "25 cm", "nikat bindu", "निकट बिंदु"], "wrong": []}],
+  "support": "However, the focal length of the eye lens cannot be decreased below a certain minimum limit.",
+  "concept": "The human eye"},
+ {"uid": "jesc110-t013",
+  "ref_answer": "Stars twinkle due to atmospheric refraction of starlight: the apparent position and brightness of the star keep changing.",
+  "key_points": [
+   {"t": "atmospheric refraction of starlight", "w": 0.7, "must": true, "alias": ["atmospheric refraction", "refraction", "apvartan", "वायुमंडलीय अपवर्तन", "अपवर्तन", "refracshan"], "wrong": ["reflection", "scattering"]},
+   {"t": "the amount of starlight entering the eye flickers (position changes)", "w": 0.3, "must": false, "alias": ["flicker", "fluctuates", "position changes", "brighter and fainter", "kabhi tez kabhi kam"], "wrong": []}],
+  "support": "The twinkling of a star is due to atmospheric refraction of starlight.",
+  "concept": "Atmospheric refraction"},
+ {"uid": "jesc110-t014",
+  "ref_answer": "Planets are much closer to the earth and are seen as extended sources, so the variations in light from their many points cancel out.",
+  "key_points": [
+   {"t": "planets are much closer to the earth", "w": 0.4, "must": false, "alias": ["closer", "much closer", "nearer", "paas", "पास", "nazdeek"], "wrong": []},
+   {"t": "they are seen as extended sources (many point sources)", "w": 0.4, "must": false, "alias": ["extended source", "extended sources", "collection of point", "bade source", "many point sources"], "wrong": ["point source"]},
+   {"t": "the variations average out (nullify)", "w": 0.2, "must": false, "alias": ["average out", "cancel", "nullified", "zero", "khatam"], "wrong": []}],
+  "support": "The planets are much closer to the earth, and are thus seen as extended sources.",
+  "concept": "Atmospheric refraction"},
+ {"uid": "jesc110-t015",
+  "ref_answer": "At very high altitudes there is almost no atmosphere to scatter sunlight, so the sky looks dark.",
+  "key_points": [
+   {"t": "scattering is not prominent at such heights (no atmosphere)", "w": 1.0, "must": true, "alias": ["no scattering", "scattering nahi", "scattering not", "no atmosphere", "atmosphere nahi", "वायुमंडल नहीं", "prakirnan nahi", "प्रकीर्णन नहीं"], "wrong": []}],
+  "support": "The sky appears dark to passengers flying at very high altitudes, as scattering is not prominent at such heights.",
+  "concept": "Scattering of light"}
+]

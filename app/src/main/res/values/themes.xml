@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.VaniGuru" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F8FA</item>
+        <item name="android:statusBarColor">#F7F8FA</item>
+        <item name="android:navigationBarColor">#F7F8FA</item>
+    </style>
+</resources>

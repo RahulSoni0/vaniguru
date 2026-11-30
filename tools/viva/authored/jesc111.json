@@ -1,0 +1,460 @@
+[
+ {
+  "uid": "jesc111-t000",
+  "note": "in-text Q1 after 11.5",
+  "ref_answer": "On its length, its area of cross-section and the nature of its material.",
+  "key_points": [
+   {
+    "t": "its length",
+    "w": 0.34,
+    "must": false,
+    "alias": [
+     "length",
+     "lambai",
+     "लंबाई",
+     "lenth"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "its area of cross-section (thickness)",
+    "w": 0.33,
+    "must": false,
+    "alias": [
+     "area of cross-section",
+     "cross section",
+     "cross-section",
+     "area",
+     "thickness",
+     "motai",
+     "मोटाई",
+     "क्षेत्रफल",
+     "kshetrafal"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "the nature of its material",
+    "w": 0.33,
+    "must": false,
+    "alias": [
+     "material",
+     "nature of material",
+     "padarth",
+     "पदार्थ",
+     "kis cheez ka",
+     "metal"
+    ],
+    "wrong": []
+   }
+  ],
+  "support": "we observe that the resistance of the conductor depends (i) on its length, (ii) on its area of cross-section, and (iii) on the nature of its material.",
+  "concept": "Factors on which the resistance of a conductor depends"
+ },
+ {
+  "uid": "jesc111-t001",
+  "note": "in-text Q2",
+  "ref_answer": "Through a thick wire, because resistance is inversely proportional to the area of cross-section.",
+  "key_points": [
+   {
+    "t": "more easily through the thick wire",
+    "w": 0.5,
+    "must": true,
+    "alias": [
+     "thick wire",
+     "thick",
+     "thicker",
+     "mota taar",
+     "mote taar",
+     "mota",
+     "मोटा",
+     "मोटे"
+    ],
+    "wrong": [
+     "thin wire",
+     "patla",
+     "पतला",
+     "patle"
+    ]
+   },
+   {
+    "t": "a thicker wire has less resistance (larger area of cross-section)",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "less resistance",
+     "lower resistance",
+     "resistance kam",
+     "kam resistance",
+     "pratirodh kam",
+     "प्रतिरोध कम",
+     "larger area",
+     "more area",
+     "area zyada",
+     "cross-section",
+     "inversely proportional"
+    ],
+    "wrong": [
+     "more resistance",
+     "resistance zyada"
+    ]
+   }
+  ],
+  "support": "Precise measurements have shown that resistance of a uniform metallic conductor is directly proportional to its length (l) and inversely proportional to the area of cross-section (A).",
+  "concept": "Factors on which the resistance of a conductor depends"
+ },
+ {
+  "uid": "jesc111-t002",
+  "note": "in-text Q3; follows from Ohm's law (V proportional to I at constant R)",
+  "ref_answer": "The current also becomes half, because current is directly proportional to the potential difference.",
+  "key_points": [
+   {
+    "t": "the current becomes half",
+    "w": 0.6,
+    "must": true,
+    "alias": [
+     "half",
+     "becomes half",
+     "aadha",
+     "aadhi",
+     "आधा",
+     "आधी",
+     "halved",
+     "one half",
+     "decreases to half"
+    ],
+    "wrong": [
+     "double",
+     "doguna",
+     "दोगुना",
+     "increase",
+     "badh"
+    ]
+   },
+   {
+    "t": "V is directly proportional to I (Ohm's law)",
+    "w": 0.4,
+    "must": false,
+    "alias": [
+     "ohm's law",
+     "ohms law",
+     "ohm law",
+     "directly proportional",
+     "V = IR",
+     "v equals i r",
+     "anupati"
+    ],
+    "wrong": []
+   }
+  ],
+  "support": "The potential difference, V, across the ends of a given metallic wire in an electric circuit is directly proportional to the current flowing through it, provided its temperature remains the same.",
+  "concept": "Ohm's law",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t003",
+  "note": "in-text Q4; the spec's B.4 example",
+  "ref_answer": "Alloys have higher resistivity than pure metals and do not oxidise (burn) readily at high temperatures.",
+  "key_points": [
+   {
+    "t": "alloys have higher resistivity",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "higher resistivity",
+     "high resistivity",
+     "resistivity zyada",
+     "zyada resistivity",
+     "resistivity adhik",
+     "pratirodhakta adhik",
+     "प्रतिरोधकता अधिक",
+     "resistiviti zyada",
+     "more resistivity"
+    ],
+    "wrong": [
+     "lower resistivity",
+     "kam resistivity",
+     "less resistivity"
+    ]
+   },
+   {
+    "t": "alloys do not oxidise (burn) readily at high temperatures",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "do not oxidise",
+     "don't oxidise",
+     "not oxidise",
+     "do not burn",
+     "don't burn",
+     "oxidise nahi",
+     "oxidize nahi",
+     "jalta nahi",
+     "jalte nahi",
+     "burn nahi",
+     "नहीं जलते",
+     "नहीं जलता"
+    ],
+    "wrong": [
+     "burns easily",
+     "jal jata",
+     "jal jaata"
+    ]
+   }
+  ],
+  "support": "Table 11.2 reveals that the resistivity of an alloy is generally higher than that of its constituent metals. Alloys do not oxidise (burn) readily at high temperatures.",
+  "concept": "Resistivity of alloys"
+ },
+ {
+  "uid": "jesc111-t004",
+  "drop": true,
+  "note": "needs Table 11.2 (table-dependent)"
+ },
+ {
+  "uid": "jesc111-t005",
+  "drop": true,
+  "note": "needs Table 11.2 (table-dependent)"
+ },
+ {
+  "uid": "jesc111-t010",
+  "note": "in-text Q3 after 11.6",
+  "ref_answer": "If one device fails the others keep working, each device gets the current it needs, and the total resistance is lower.",
+  "key_points": [
+   {
+    "t": "if one device fails, the others keep working",
+    "w": 0.4,
+    "must": false,
+    "alias": [
+     "others keep working",
+     "others work",
+     "baaki chalte",
+     "baaki chalenge",
+     "one fails",
+     "ek kharab",
+     "independent",
+     "alag alag",
+     "circuit is not broken",
+     "not broken"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "each device gets the current (and voltage) it needs: a parallel circuit divides the current",
+    "w": 0.3,
+    "must": false,
+    "alias": [
+     "divides the current",
+     "different current",
+     "same voltage",
+     "full voltage",
+     "same potential difference",
+     "current divide",
+     "apna current"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "the total resistance is decreased",
+    "w": 0.3,
+    "must": false,
+    "alias": [
+     "resistance decreases",
+     "less resistance",
+     "lower resistance",
+     "resistance kam",
+     "kam resistance",
+     "total resistance kam"
+    ],
+    "wrong": [
+     "resistance increases",
+     "resistance zyada"
+    ]
+   }
+  ],
+  "support": "Another major disadvantage of a series circuit is that when one component fails the circuit is broken and none of the components works. On the other hand, a parallel circuit divides the current through the electrical gadgets. The total resistance in a parallel circuit is decreased as per Eq. (11.18).",
+  "concept": "Resistors in parallel"
+ },
+ {
+  "uid": "jesc111-t013",
+  "note": "in-text Q1 after 11.7",
+  "ref_answer": "The heating element is an alloy of high resistance, so much heat is produced in it; the cord has low resistance, so little heat is produced.",
+  "key_points": [
+   {
+    "t": "the heating element has high resistance (an alloy of high resistivity), so more heat is produced",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "element has high resistance",
+     "high resistance",
+     "high resistivity",
+     "alloy",
+     "nichrome",
+     "resistance zyada",
+     "zyada resistance",
+     "more heat",
+     "zyada garmi",
+     "zyada heat"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "the cord has low resistance (a good conductor), so little heat is produced",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "cord has low resistance",
+     "low resistance",
+     "low resistivity",
+     "less resistance",
+     "copper",
+     "good conductor",
+     "resistance kam",
+     "kam resistance",
+     "kam heat",
+     "kam garmi"
+    ],
+    "wrong": [
+     "cord has high resistance"
+    ]
+   }
+  ],
+  "support": "Table 11.2 reveals that the resistivity of an alloy is generally higher than that of its constituent metals.",
+  "concept": "Heating effect of electric current",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t016",
+  "note": "in-text Q1 after 11.8",
+  "ref_answer": "Electric power, P = VI: the potential difference across the device times the current through it.",
+  "key_points": [
+   {
+    "t": "electric power",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "power",
+     "electric power",
+     "shakti",
+     "विद्युत शक्ति",
+     "pawar",
+     "watt"
+    ],
+    "wrong": []
+   },
+   {
+    "t": "P = VI (potential difference times current)",
+    "w": 0.5,
+    "must": false,
+    "alias": [
+     "vi",
+     "v i",
+     "v into i",
+     "voltage into current",
+     "voltage and current",
+     "potential difference and current",
+     "i square r",
+     "i2r",
+     "v square by r"
+    ],
+    "wrong": []
+   }
+  ],
+  "support": "Equation (11.21) gives the rate at which electric energy is dissipated or consumed in an electric circuit. This is also termed as electric power. The power P is given by P = VI Or P = I2R = V2/R",
+  "concept": "Electric power"
+ },
+ {
+  "uid": "jesc111-t018",
+  "note": "Exercise Q1: each part R/5, five in parallel give R/25, so R/R' = 25",
+  "answer": {
+   "index": 3
+  },
+  "support": "Thus, we may conclude that the reciprocal of the equivalent resistance of a group of resistances joined in parallel is equal to the sum of the reciprocals of the individual resistances.",
+  "concept": "Resistors in parallel",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t019",
+  "note": "Exercise Q2",
+  "answer": {
+   "index": 1
+  },
+  "stem_spoken": "Which of the following terms does not represent electrical power in a circuit?",
+  "options": [
+   "I²R",
+   "IR²",
+   "VI",
+   "V²/R"
+  ],
+  "options_spoken": [
+   "I square R",
+   "I R square",
+   "V I",
+   "V square by R"
+  ],
+  "support": "The power P is given by P = VI Or P = I2R = V2/R",
+  "concept": "Electric power",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t020",
+  "note": "Exercise Q3: R fixed, P = V²/R, half voltage gives one quarter power = 25 W",
+  "answer": {
+   "index": 3
+  },
+  "support": "The power P is given by P = VI Or P = I2R = V2/R",
+  "concept": "Electric power",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t021",
+  "note": "Exercise Q4: series 2R, parallel R/2; H = V²t/R so H_s : H_p = 1:4",
+  "answer": {
+   "index": 2
+  },
+  "support": "The law implies that heat produced in a resistor is (i) directly proportional to the square of current for a given resistance, (ii) directly proportional to resistance for a given current",
+  "concept": "Heating effect of electric current",
+  "flags": [
+   "derived"
+  ]
+ },
+ {
+  "uid": "jesc111-t022",
+  "note": "Exercise Q5; the spec's B.3 example",
+  "ref_answer": "In parallel across the two points.",
+  "key_points": [
+   {
+    "t": "connected in parallel across the two points",
+    "w": 1.0,
+    "must": true,
+    "alias": [
+     "parallel",
+     "in parallel",
+     "samanantar",
+     "samantar",
+     "समानांतर",
+     "समांतर",
+     "parelal",
+     "paralel"
+    ],
+    "wrong": [
+     "series",
+     "shreni",
+     "श्रेणी",
+     "series mein"
+    ]
+   }
+  ],
+  "support": "The voltmeter is always connected in parallel across the points between which the potential difference is to be measured.",
+  "concept": "Electric potential and potential difference"
+ }
+]

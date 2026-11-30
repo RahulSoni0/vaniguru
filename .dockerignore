@@ -1,0 +1,22 @@
+# Keep the build context small and free of local or private files.
+.git
+.gitignore
+.gradle
+.kotlin
+.idea
+.claude
+*.iml
+local.properties
+**/build
+**/.venv
+**/node_modules
+**/__pycache__
+**/.DS_Store
+out
+dist
+artifacts
+captures
+*.apk
+*.litertlm
+*.onnx
+*.db
