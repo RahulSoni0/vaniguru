@@ -45,6 +45,8 @@ Galaxy S9+.
 
 ## Quick start
 
+**Prebuilt APK:** Download [vaniguru-debug.apk](https://github.com/RahulSoni0/vaniguru/releases/download/v0.1.0-demo/vaniguru-debug.apk) from the [v0.1.0-demo release](https://github.com/RahulSoni0/vaniguru/releases/tag/v0.1.0-demo) (146 MB, no network permission). The APK does not bundle the Gemma model, NCERT pack, or speech models — push those to the phone once with `./setup.sh` (see [SETUP.md](SETUP.md)).
+
 VaniGuru is an Android app, so the main path is: build it and put it on a phone.
 
 **One command (macOS or Linux, with JDK 17 and the Android SDK installed):**
